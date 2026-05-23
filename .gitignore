@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+backend/.env
+
+node_modules/
+frontend/dist/
+frontend/.env
+
+pgdata/
+.idea/
+backend/chat.db
+*.db
+.pytest_cache/
+backend/.pytest_cache/
