@@ -10,7 +10,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    app_name: str = "chat-api"
+    app_name: str = "chatrobot-api"
     app_version: str = "0.1.0"
     api_prefix: str = "/api"
     cors_origins: str = "http://localhost:5173"

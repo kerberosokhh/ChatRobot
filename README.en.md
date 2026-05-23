@@ -1,4 +1,4 @@
-# ChatGPT-Style Chat System
+# ChatRobot
 
 [中文 README](./README.md)
 

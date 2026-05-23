@@ -1,4 +1,4 @@
-# ChatGPT 式对话系统
+# ChatRobot
 
 [English README](./README.en.md)
 

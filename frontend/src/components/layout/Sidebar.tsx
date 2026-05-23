@@ -28,8 +28,8 @@ export function Sidebar() {
           ◈
         </span>
         <div>
-          <span className="sidebar__brand-name">DeepSeek</span>
-          <span className="sidebar__brand-tag">Neural Chat</span>
+          <span className="sidebar__brand-name">ChatRobot</span>
+          <span className="sidebar__brand-tag">AI Chat</span>
         </div>
       </div>
       <button type="button" className="btn btn--primary sidebar__new" onClick={() => void createConversation()}>

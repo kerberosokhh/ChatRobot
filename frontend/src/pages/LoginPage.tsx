@@ -37,7 +37,7 @@ export function LoginPage() {
       <div className="auth-card">
         <div className="auth-card__glow" aria-hidden />
         <h1>{mode === "login" ? "登录" : "注册"}</h1>
-        <p className="auth-card__subtitle">DeepSeek 智能对话平台</p>
+        <p className="auth-card__subtitle">ChatRobot 智能对话平台</p>
       <form className="auth-form" onSubmit={submit}>
         <label>
           邮箱
